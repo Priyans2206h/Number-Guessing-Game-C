@@ -1,0 +1,4 @@
+# Build artifacts
+number_guessing_game
+*.o
+.DS_Store
